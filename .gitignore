@@ -1,0 +1,19 @@
+# Checkpoints & Weights (Store these on Hugging Face Hub or Drive, never GitHub)
+*.safetensors
+*.bin
+*.pt
+*.zip
+gemma-gen-checkpoints/
+scorer_experiments/
+final_gemma_scorer/
+gemma-gen-model/
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
